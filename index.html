@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AquaSafe | Clean Water & Sanitation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f9fb;
+        }
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #0096c7;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AquaSafe</h1>
+    <p>SDG 6 – Clean Water & Sanitation</p>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#report">Report Issue</a>
+    <a href="#alerts">Alerts</a>
+</nav>
+
+<div class="container" id="dashboard">
+    <div class="card">
+        <h2>Community Dashboard</h2>
+        <p>✔ Water Quality Status: <strong>Safe</strong></p>
+        <p>✔ Reported Issues This Week: 3</p>
+        <p>✔ Resolved Issues: 2</p>
+    </div>
+</div>
+
+<div class="container" id="report">
+    <div class="card">
+        <h2>Report Water / Sanitation Issue</h2>
+        <form>
+            <label>Location</label>
+            <input type="text" placeholder="Enter location">
+
+            <label>Issue Type</label>
+            <input type="text" placeholder="e.g. Dirty water, broken pipe">
+
+            <label>Description</label>
+            <textarea rows="4" placeholder="Describe the issue"></textarea>
+
+            <button type="submit">Submit Report</button>
+        </form>
+    </div>
+</div>
+
+<div class="container" id="alerts">
+    <div class="card">
+        <h2>Water Safety Alerts</h2>
+        <ul>
+            <li>⚠ Avoid drinking tap water in Zone A (maintenance ongoing)</li>
+            <li>✔ Water supply restored in Zone C</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>AquaSafe Prototype | Agile Programming Assignment</p>
+</footer>
+
+</body>
+</html>
